@@ -1,0 +1,12 @@
+cards_played:
+  - A♥
+  - J♦
+  - 4♥
+  - 2♦
+  - 3♠
+
+cards_held_in_hand: []
+
+jokers:
+  - Four Fingers
+  - Smeared Joker 
